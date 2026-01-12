@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sandra Osei - Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Custom styles for geometric accents (approximating the template's red shapes) */
+        .clip-red-top {
+            clip-path: polygon(0 0, 100% 0, 100% 80%, 0 100%);
+        }
+        .clip-red-bottom {
+            clip-path: polygon(0 20%, 100% 0, 100% 100%, 0 100%);
+        }
+    </style>
+</head>
+
+
+<body class="bg-black text-white font-sans antialiased">
+    <!-- Navbar -->
+    <nav class="container mx-auto px-4 py-6 flex justify-between items-center">
+        <div class="text-[#4CAF50] text-2xl font-bold flex items-center">
+            <span class="mr-2">•</span> Sandra
+        </div>
+        <ul class="hidden md:flex space-x-6 text-gray-300">
+            <li><a href="#home" class="hover:text-white transition">Home</a></li>
+            <li><a href="#about" class="hover:text-white transition">About</a></li>
+            <li><a href="#experience" class="hover:text-white transition">Experience</a></li>
+            <li><a href="#projects" class="hover:text-white transition">Projects</a></li>
+            <li><a href="#contact" class="hover:text-white transition">Contact</a></li>
+        </ul>
+        <button class="bg-[#4CAF50] text-white px-4 py-2 rounded hover:bg-[#45a049]">Let's Connect</button>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="max-w-7xl relative container mx-auto px-4 py-20 flex flex-col md:flex-row items-center justify-between scroll-mt-16">
+        <div class="z-10 md:w-1/2">
+            <h1 class="text-5xl font-bold">Hi, I'm Sandra.</h1>
+            <h2 class="text-4xl font-bold mt-2">A Data Scientist based in Grand Rapids, MI.</h2>
+            <p class="text-gray-400 mt-4">Data Science • Analytics • Visualization • Machine Learning</p>
+            <button class="mt-6 bg-[#4CAF50] text-white px-6 py-3 rounded hover:bg-[#45a049]">To a project? Let's connect.</button>
+        </div>
+        <div class="md:w-1/2 mt-10 md:mt-0">
+            <!-- Placeholder for your photo; replace src with your image URL -->
+            <img src="Sandra Headshot.jpg" alt="Sandra Osei" class="rounded-lg shadow-lg">
+        </div>
+        <!-- Accent overlay -->
+        <div class="absolute bottom-0 left-0 w-full h-20 bg-[#FAF9F6] clip-red-bottom"></div>
+    </section>
+
+    <!-- Skills Bar -->
+    <div class="bg-black py-4 overflow-hidden max-w-7xl ">
+        <div class="container mx-auto flex space-x-8 text-gray-400 uppercase tracking-wide animate-marquee whitespace-nowrap">
+            <span>Python</span><span>R</span><span>SQL</span><span>Power BI</span><span>SPSS</span><span>Machine Learning</span><span>Data Visualization</span><span>Statistics</span>
+            <!-- Duplicate for seamless loop -->
+            <span>Python</span><span>R</span><span>SQL</span><span>Power BI</span><span>SPSS</span><span>Machine Learning</span><span>Data Visualization</span><span>Statistics</span>
+        </div>
+    </div>
+    <style>
+        @keyframes marquee {
+            0% { transform: translateX(0); }
+            100% { transform: translateX(-50%); }
+        }
+        .animate-marquee {
+            animation: marquee 20s linear infinite;
+        }
+    </style>
+
+    <!-- About Section -->
+    <section id="about" class="relative bg-white text-black py-20 max-w-7xl mx-auto scroll-mt-16">
+        <div class="container mx-auto px-4">
+            <h3 class="text-[#4CAF50] text-xl font-bold uppercase">Sandra Osei</h3>
+            <h2 class="text-5xl font-bold">Passionate Data Scientist and Analyst.</h2>
+            <p class="mt-4 text-gray-600">Pursuing MSc in Data Science and Analytics at Grand Valley State University. Experienced in data analysis, visualization, and philanthropy research. Committed to leveraging data for impactful insights and community engagement.</p>
+            <div class="mt-8 grid grid-cols-1 md:grid-cols-3 gap-4 text-sm uppercase">
+                <div>Born in Ghana</div>
+                <div>Experience 2+ Years</div>
+                <div>Date of Birth: [Add if desired]</div>
+            </div>
+            <div class="mt-8 grid grid-cols-1 md:grid-cols-3 gap-4 text-center">
+                <div class="border border-gray-300 p-4">
+                    <h4 class="text-4xl font-bold">3.8+</h4>
+                    <p>GPA</p>
+                </div>
+                <div class="bg-black text-white p-4">
+                    <h4 class="text-4xl font-bold">5+</h4>
+                    <p>Projects & Roles</p>
+                </div>
+                <div class="border border-gray-300 p-4">
+                    <h4 class="text-4xl font-bold">3+</h4>
+                    <p>Volunteer Services</p>
+                </div>
+            </div>
+        </div>
+        <!-- Accent -->
+        <div class="absolute top-0 left-0 w-full h-20 bg-[#FAF9F6] clip-red-top"></div>
+        <div class="absolute bottom-0 right-0 w-full h-20 bg-[#FAF9F6] clip-red-bottom transform rotate-180"></div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="container mx-auto px-4 py-20 max-w-7xl scroll-mt-10">
+        <h2 class="text-4xl font-bold text-center mb-10">Experience</h2>
+        <div class="space-y-8">
+            <div>
+                <h3 class="text-2xl font-bold">Graduate Research Assistant</h3>
+                <p class="text-gray-400">Dorothy A. Johnson Center for Philanthropy – Grand Valley State University | May 2025 – Present</p>
+                <ul class="list-disc pl-5 text-gray-300">
+                    <li>Conduct background research and literature reviews.</li>
+                    <li>Apply qualitative and quantitative analysis using Python and R.</li>
+                    <li>Draft and edit research deliverables.</li>
+                    <li>Explore intersections of philanthropy and data science.</li>
+                </ul>
+            </div>
+            <div>
+                <h3 class="text-2xl font-bold">Civic Engagement Associate</h3>
+                <p class="text-gray-400">Office of Student Life – Grand Valley State University | December 2024 – Present</p>
+                <ul class="list-disc pl-5 text-gray-300">
+                    <li>Organize and lead volunteer opportunities.</li>
+                    <li>Manage Civic Engagement website.</li>
+                    <li>Participate in weekly meetings.</li>
+                    <li>Prepare reports on volunteer activities.</li>
+                </ul>
+            </div>
+            <div>
+                <h3 class="text-2xl font-bold">Teaching Assistant</h3>
+                <p class="text-gray-400">University of Ghana – Department of Statistics | Nov 2023 – Aug 2024</p>
+                <ul class="list-disc pl-5 text-gray-300">
+                    <li>Assisted students with coursework.</li>
+                    <li>Supervised undergraduate theses.</li>
+                    <li>Communicated with students and faculty.</li>
+                    <li>Led weekly study sessions.</li>
+                </ul>
+            </div>
+            <div>
+                <h3 class="text-2xl font-bold">Financial and Actuarial Intern</h3>
+                <p class="text-gray-400">National Insurance Commission – Accra, Ghana | Oct 2022 – Dec 2022</p>
+                <ul class="list-disc pl-5 text-gray-300">
+                    <li>Collected and analyzed financial data.</li>
+                    <li>Reviewed actuarial products and financial statements.</li>
+                    <li>Monitored employee performance metrics.</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="bg-white text-black py-20 max-w-7xl mx-auto scroll-mt-10">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-10">
+                <span class="text-[#4CAF50] text-xl font-bold uppercase">Projects</span>
+                <h2 class="text-4xl font-bold">Portfolio</h2>
+                <p class="text-gray-600 uppercase">Recognitions & Accomplishments</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="bg-gray-100 p-6 rounded-lg">
+                    <img src="https://www.unesco.org/sites/default/files/stem-report-c-rawpixel-com-shutterstock-com_0.jpg" alt="Project 1" class="mb-4">
+                    <span class="bg-[#4CAF50] text-white px-2 py-1 text-sm uppercase">Data Visualization</span>
+                    <h3 class="text-2xl font-bold mt-2">Visualizing Women’s Educational Attainment in Michigan’s Top Ten Populous Counties</h3>
+                    <p class="text-gray-600 mt-2">Completed April 2025. Interactive D3.js dashboard using ACS data. Tools: JavaScript.</p>
+                    <a href="#" class="text-gray-500 mt-4 block">Read More</a>
+                </div>
+                <div class="bg-gray-100 p-6 rounded-lg">
+                    <img src="https://diamondbuzz.blog/wp-content/uploads/2021/04/GIA-Diamond-Cut-Scale-1024x768.jpg" alt="Project 2" class="mb-4">
+                    <span class="bg-[#4CAF50] text-white px-2 py-1 text-sm uppercase">Statistical Modeling</span>
+                    <h3 class="text-2xl font-bold mt-2">Linear Regression Analysis of Diamond Characteristics</h3>
+                    <p class="text-gray-600 mt-2">Completed April 2025. Regression in R, R-squared 0.85. Tools: R.</p>
+                    <a href="#" class="text-gray-500 mt-4 block">Read More</a>
+                </div>
+                <div class="bg-gray-100 p-6 rounded-lg">
+                    <img src="https://iongroup.com/wp-content/uploads/2025/01/T16277_Blog-post-on-24-hour-trading-in-equities-markets_Featured-Image.png" alt="Project 3" class="mb-4">
+                    <span class="bg-[#4CAF50] text-white px-2 py-1 text-sm uppercase">Financial Analysis</span>
+                    <h3 class="text-2xl font-bold mt-2">Stock Market Volatility and CAPM Analysis on the Ghana Stock Exchange</h3>
+                    <p class="text-gray-600 mt-2">Bachelor's Final Project, August 2023. Analyzed volatility, Beta, and returns.</p>
+                    <a href="#" class="text-gray-500 mt-4 block">Read More</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="container mx-auto px-4 py-20 max-w-7xl scroll-mt-10">
+        <h2 class="text-4xl font-bold text-center mb-10">Skills</h2>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+            <div>
+                <h3 class="text-2xl font-bold">Technical Skills</h3>
+                <ul class="list-disc pl-5 text-gray-300">
+                    <li>Proficiency in software tools (e.g., Python, Microsoft Office suite, R, SPSS, SQL and Power BI).</li>
+                </ul>
+            </div>
+            <div>
+                <h3 class="text-2xl font-bold">Soft Skills</h3>
+                <ul class="list-disc pl-5 text-gray-300">
+                    <li>Leadership, Communication, Conflict Resolution, Problem-solving, Teamwork, Time management, Cultural Competency, Adaptability, Quick Learner.</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Leadership Honors Section -->
+    <section class="bg-white text-black py-20 max-w-7xl mx-auto scroll-mt-10">
+        <div class="container mx-auto px-4">
+            <h2 class="text-4xl font-bold text-center mb-10">Leadership Honors</h2>
+            <div class="space-y-8">
+                <div>
+                    <h3 class="text-2xl font-bold">Cook Leadership Academy Fellow</h3>
+                    <p class="text-gray-600">Grand Valley State University | Aug 2025 – Present</p>
+                    <ul class="list-disc pl-5">
+                        <li>Selected as a fellow in the prestigious program.</li>
+                        <li>Engaged in leadership seminars, mentoring, and service-learning.</li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-2xl font-bold">Omicron Delta Kappa National Leadership Honor Society</h3>
+                    <p class="text-gray-600">GVSU | Inducted April 2025</p>
+                    <ul class="list-disc pl-5">
+                        <li>Recognized for excellence in leadership, scholarship, and service.</li>
+                        <li>Part of a selective cohort of student leaders.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Volunteer Services Section -->
+    <section class="container mx-auto px-4 py-20 max-w-7xl scroll-mt-10">
+        <h2 class="text-4xl font-bold text-center mb-10">Volunteer Services</h2>
+        <div class="space-y-8">
+            <div>
+                <h3 class="text-2xl font-bold">Volunteer, Gilda’s Club Grand Rapids</h3>
+                <p class="text-gray-400">January 19, 2025</p>
+                <ul class="list-disc pl-5 text-gray-300">
+                    <li>Help prepare and prep meals for families impacted by cancer.</li>
+                    <li>Collaborated to create a joyful mealtime experience.</li>
+                </ul>
+            </div>
+            <div>
+                <h3 class="text-2xl font-bold">Volunteer, Hispanic Center of Western Michigan</h3>
+                <p class="text-gray-400">February 25, 2025</p>
+                <ul class="list-disc pl-5 text-gray-300">
+                    <li>Engaged preschoolers through educational activities.</li>
+                    <li>Supported staff in creating a welcoming space.</li>
+                </ul>
+            </div>
+            <div>
+                <h3 class="text-2xl font-bold">Community Service Volunteer, Dégagé</h3>
+                <p class="text-gray-400">August 21, 2025</p>
+                <ul class="list-disc pl-5 text-gray-300">
+                    <li>Participated in community clean-up.</li>
+                    <li>Assisted with sorting and distributing clothes.</li>
+                    <li>Collaborated to promote community well-being.</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="bg-white text-black py-20 max-w-7xl mx-auto scroll-mt-10">
+        <div class="container mx-auto px-4 text-center">
+            <h2 class="text-4xl font-bold mb-6">Get in Touch</h2>
+            <p class="text-gray-600 mb-8">Feel free to reach out for collaborations or opportunities.</p>
+            <div class="space-y-4">
+                <p>Email: oseis@mail.gvsu.edu</p>
+                <p>LinkedIn: <a href="#" class="text-[#4CAF50] hover:underline">My LinkedIn</a></p>
+            </div>
+            <!-- Simple contact form -->
+            <form class="mt-8 max-w-md mx-auto space-y-4">
+                <input type="text" placeholder="Your Name" class="w-full p-3 border border-gray-300 rounded">
+                <input type="email" placeholder="Your Email" class="w-full p-3 border border-gray-300 rounded">
+                <textarea placeholder="Your Message" class="w-full p-3 border border-gray-300 rounded h-32"></textarea>
+                <button type="submit" class="bg-[#4CAF50] text-white px-6 py-3 rounded w-full hover:bg-[#45a049]">Send Message</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-black py-6 text-center text-gray-500 max-w-7xl mx-auto">
+        <p>&copy; 2025 Sandra Osei. All rights reserved.</p>
+    </footer>
+</body>
+</html>
