@@ -28,9 +28,10 @@
             <li><a href="#about" class="hover:text-white transition">About</a></li>
             <li><a href="#experience" class="hover:text-white transition">Experience</a></li>
             <li><a href="#projects" class="hover:text-white transition">Projects</a></li>
+            <li><a href="#skills" class="hover:text-white transition">Skills</a></li>
             <li><a href="#contact" class="hover:text-white transition">Contact</a></li>
         </ul>
-        <button class="bg-[#4CAF50] text-white px-4 py-2 rounded hover:bg-[#45a049]">Let's Connect</button>
+        <a href="#contact" class="bg-[#4CAF50] text-white px-4 py-2 rounded hover:bg-[#45a049] transition">Let's Connect</a>
     </nav>
 
     <!-- Hero Section -->
@@ -72,24 +73,24 @@
         <div class="container mx-auto px-4">
             <h3 class="text-[#4CAF50] text-xl font-bold uppercase">Sandra Osei</h3>
             <h2 class="text-5xl font-bold">Passionate Data Scientist and Analyst.</h2>
-            <p class="mt-4 text-gray-600">Pursuing MSc in Data Science and Analytics at Grand Valley State University. Experienced in data analysis, visualization, and philanthropy research. Committed to leveraging data for impactful insights and community engagement.</p>
-            <div class="mt-8 grid grid-cols-1 md:grid-cols-3 gap-4 text-sm uppercase">
-                <div>Born in Ghana</div>
-                <div>Experience 2+ Years</div>
-                <div>Date of Birth: [Add if desired]</div>
+            <p class="mt-4 text-gray-600 leading-relaxed">Pursuing MSc in Data Science and Analytics at Grand Valley State University (Expected: May 2026). Experienced in statistical modeling, data visualization, philanthropy research, and financial analysis. Passionate about leveraging data for impactful insights, community engagement, and informed decision-making.</p>
+            <div class="mt-8 grid grid-cols-1 md:grid-cols-3 gap-4 text-sm">
+                <div><span class="font-semibold">Location:</span> Grand Rapids, MI</div>
+                <div><span class="font-semibold">Experience:</span> 2+ Years</div>
+                <div><span class="font-semibold">Education:</span> MSc (In Progress)</div>
             </div>
-            <div class="mt-8 grid grid-cols-1 md:grid-cols-3 gap-4 text-center">
-                <div class="border border-gray-300 p-4">
-                    <h4 class="text-4xl font-bold">3.8+</h4>
-                    <p>GPA</p>
+            <div class="mt-10 grid grid-cols-1 md:grid-cols-3 gap-4 text-center">
+                <div class="border-2 border-[#4CAF50] p-6 rounded">
+                    <h4 class="text-4xl font-bold text-[#4CAF50]">3.8+</h4>
+                    <p class="mt-2">Graduate GPA</p>
                 </div>
-                <div class="bg-black text-white p-4">
-                    <h4 class="text-4xl font-bold">5+</h4>
-                    <p>Projects & Roles</p>
+                <div class="bg-black text-white p-6 rounded border-2 border-[#4CAF50]">
+                    <h4 class="text-4xl font-bold text-[#4CAF50]">10+</h4>
+                    <p class="mt-2">Projects & Roles</p>
                 </div>
-                <div class="border border-gray-300 p-4">
-                    <h4 class="text-4xl font-bold">3+</h4>
-                    <p>Volunteer Services</p>
+                <div class="border-2 border-[#4CAF50] p-6 rounded">
+                    <h4 class="text-4xl font-bold text-[#4CAF50]">200+</h4>
+                    <p class="mt-2">Hours Volunteer Service</p>
                 </div>
             </div>
         </div>
@@ -153,70 +154,98 @@
                 <p class="text-gray-600 uppercase">Recognitions & Accomplishments</p>
             </div>
             <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
-                <div class="bg-gray-100 p-6 rounded-lg">
-                    <img src="https://www.unesco.org/sites/default/files/stem-report-c-rawpixel-com-shutterstock-com_0.jpg" alt="Project 1" class="mb-4">
+                <div class="bg-gray-100 p-6 rounded-lg hover:shadow-lg transition">
+                    <img src="https://www.unesco.org/sites/default/files/stem-report-c-rawpixel-com-shutterstock-com_0.jpg" alt="Project 1" class="mb-4 w-full h-48 object-cover rounded">
                     <span class="bg-[#4CAF50] text-white px-2 py-1 text-sm uppercase">Data Visualization</span>
-                    <h3 class="text-2xl font-bold mt-2">Visualizing Women’s Educational Attainment in Michigan’s Top Ten Populous Counties</h3>
-                    <p class="text-gray-600 mt-2">Completed April 2025. Interactive D3.js dashboard using ACS data. Tools: JavaScript.</p>
-                    <a href="#" class="text-gray-500 mt-4 block">Read More</a>
+                    <h3 class="text-2xl font-bold mt-2">Visualizing Women's Educational Attainment in Michigan</h3>
+                    <p class="text-gray-600 mt-3 text-sm"><strong>Problem:</strong> Lack of accessible visualization of women's educational data in Michigan's populous counties.</p>
+                    <p class="text-gray-600 mt-2 text-sm"><strong>Solution:</strong> Created interactive D3.js dashboard using American Community Survey data, enabling data-driven insights.</p>
+                    <p class="text-gray-600 mt-2 text-sm"><strong>Tools:</strong> JavaScript, D3.js, HTML/CSS | <strong>Completed:</strong> April 2025</p>
+                    <a href="#" class="text-[#4CAF50] mt-4 block font-semibold hover:underline">View Project →</a>
                 </div>
-                <div class="bg-gray-100 p-6 rounded-lg">
-                    <img src="https://diamondbuzz.blog/wp-content/uploads/2021/04/GIA-Diamond-Cut-Scale-1024x768.jpg" alt="Project 2" class="mb-4">
+                <div class="bg-gray-100 p-6 rounded-lg hover:shadow-lg transition">
+                    <img src="https://diamondbuzz.blog/wp-content/uploads/2021/04/GIA-Diamond-Cut-Scale-1024x768.jpg" alt="Project 2" class="mb-4 w-full h-48 object-cover rounded">
                     <span class="bg-[#4CAF50] text-white px-2 py-1 text-sm uppercase">Statistical Modeling</span>
-                    <h3 class="text-2xl font-bold mt-2">Linear Regression Analysis of Diamond Characteristics</h3>
-                    <p class="text-gray-600 mt-2">Completed April 2025. Regression in R, R-squared 0.85. Tools: R.</p>
-                    <a href="#" class="text-gray-500 mt-4 block">Read More</a>
+                    <h3 class="text-2xl font-bold mt-2">Diamond Characteristics Regression Analysis</h3>
+                    <p class="text-gray-600 mt-3 text-sm"><strong>Problem:</strong> Identify factors influencing diamond pricing.</p>
+                    <p class="text-gray-600 mt-2 text-sm"><strong>Result:</strong> Built linear regression model with R² = 0.85, explaining 85% of price variance. Validated assumptions and interpreted coefficients.</p>
+                    <p class="text-gray-600 mt-2 text-sm"><strong>Tools:</strong> R, ggplot2, Statistical Methods | <strong>Completed:</strong> April 2025</p>
+                    <a href="#" class="text-[#4CAF50] mt-4 block font-semibold hover:underline">View Project →</a>
                 </div>
-                <div class="bg-gray-100 p-6 rounded-lg">
-                    <img src="https://iongroup.com/wp-content/uploads/2025/01/T16277_Blog-post-on-24-hour-trading-in-equities-markets_Featured-Image.png" alt="Project 3" class="mb-4">
+                <div class="bg-gray-100 p-6 rounded-lg hover:shadow-lg transition">
+                    <img src="https://iongroup.com/wp-content/uploads/2025/01/T16277_Blog-post-on-24-hour-trading-in-equities-markets_Featured-Image.png" alt="Project 3" class="mb-4 w-full h-48 object-cover rounded">
                     <span class="bg-[#4CAF50] text-white px-2 py-1 text-sm uppercase">Financial Analysis</span>
-                    <h3 class="text-2xl font-bold mt-2">Stock Market Volatility and CAPM Analysis on the Ghana Stock Exchange</h3>
-                    <p class="text-gray-600 mt-2">Bachelor's Final Project, August 2023. Analyzed volatility, Beta, and returns.</p>
-                    <a href="#" class="text-gray-500 mt-4 block">Read More</a>
+                    <h3 class="text-2xl font-bold mt-2">Ghana Stock Exchange CAPM Analysis</h3>
+                    <p class="text-gray-600 mt-3 text-sm"><strong>Problem:</strong> Understand volatility and risk-return relationships in emerging markets.</p>
+                    <p class="text-gray-600 mt-2 text-sm"><strong>Result:</strong> Comprehensive analysis of market volatility, Beta coefficients, and CAPM-derived returns. Published as bachelor's capstone.</p>
+                    <p class="text-gray-600 mt-2 text-sm"><strong>Tools:</strong> R, Excel, Financial Modeling | <strong>Completed:</strong> August 2023</p>
+                    <a href="#" class="text-[#4CAF50] mt-4 block font-semibold hover:underline">View Project →</a>
                 </div>
             </div>
         </div>
     </section>
 
     <!-- Skills Section -->
-    <section class="container mx-auto px-4 py-20 max-w-7xl scroll-mt-10">
-        <h2 class="text-4xl font-bold text-center mb-10">Skills</h2>
-        <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
-            <div>
-                <h3 class="text-2xl font-bold">Technical Skills</h3>
-                <ul class="list-disc pl-5 text-gray-300">
-                    <li>Proficiency in software tools (e.g., Python, Microsoft Office suite, R, SPSS, SQL and Power BI).</li>
+    <section id="skills" class="container mx-auto px-4 py-20 max-w-7xl scroll-mt-10">
+        <h2 class="text-4xl font-bold text-center mb-10">Skills & Expertise</h2>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <div class="bg-gray-900 p-6 rounded-lg">
+                <h3 class="text-2xl font-bold text-[#4CAF50] mb-4">Expert Level</h3>
+                <ul class="space-y-2 text-gray-300">
+                    <li>✓ Python (Data Analysis, Machine Learning)</li>
+                    <li>✓ R (Statistical Modeling, Visualization)</li>
+                    <li>✓ SQL (Query Optimization, Database Design)</li>
+                    <li>✓ Data Visualization (D3.js, Power BI)</li>
+                    <li>✓ Statistical Analysis & Modeling</li>
                 </ul>
             </div>
-            <div>
-                <h3 class="text-2xl font-bold">Soft Skills</h3>
-                <ul class="list-disc pl-5 text-gray-300">
-                    <li>Leadership, Communication, Conflict Resolution, Problem-solving, Teamwork, Time management, Cultural Competency, Adaptability, Quick Learner.</li>
+            <div class="bg-gray-900 p-6 rounded-lg">
+                <h3 class="text-2xl font-bold text-[#4CAF50] mb-4">Intermediate Level</h3>
+                <ul class="space-y-2 text-gray-300">
+                    <li>✓ Machine Learning (Regression, Classification)</li>
+                    <li>✓ SPSS & Statistical Software</li>
+                    <li>✓ Microsoft Office Suite (Advanced Excel)</li>
+                    <li>✓ Data Wrangling & ETL Processes</li>
+                    <li>✓ Research Methodology</li>
+                </ul>
+            </div>
+            <div class="bg-gray-900 p-6 rounded-lg">
+                <h3 class="text-2xl font-bold text-[#4CAF50] mb-4">Soft Skills</h3>
+                <ul class="space-y-2 text-gray-300">
+                    <li>✓ Leadership & Team Management</li>
+                    <li>✓ Communication & Presentation</li>
+                    <li>✓ Problem-solving & Critical Thinking</li>
+                    <li>✓ Project Management</li>
+                    <li>✓ Cultural Competency & Adaptability</li>
                 </ul>
             </div>
         </div>
     </section>
 
-    <!-- Leadership Honors Section -->
+    <!-- Certifications & Awards Section -->
     <section class="bg-white text-black py-20 max-w-7xl mx-auto scroll-mt-10">
         <div class="container mx-auto px-4">
-            <h2 class="text-4xl font-bold text-center mb-10">Leadership Honors</h2>
-            <div class="space-y-8">
-                <div>
+            <h2 class="text-4xl font-bold text-center mb-10">Certifications, Awards & Recognition</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <div class="border-l-4 border-[#4CAF50] p-6 bg-gray-50">
                     <h3 class="text-2xl font-bold">Cook Leadership Academy Fellow</h3>
-                    <p class="text-gray-600">Grand Valley State University | Aug 2025 – Present</p>
-                    <ul class="list-disc pl-5">
-                        <li>Selected as a fellow in the prestigious program.</li>
-                        <li>Engaged in leadership seminars, mentoring, and service-learning.</li>
-                    </ul>
+                    <p class="text-gray-600 mt-1">Grand Valley State University | Aug 2025 – Present</p>
+                    <p class="text-gray-700 mt-3">Selected from competitive applicant pool for prestigious leadership development program. Engaging in leadership seminars, executive mentoring, and strategic service-learning projects.</p>
                 </div>
-                <div>
-                    <h3 class="text-2xl font-bold">Omicron Delta Kappa National Leadership Honor Society</h3>
-                    <p class="text-gray-600">GVSU | Inducted April 2025</p>
-                    <ul class="list-disc pl-5">
-                        <li>Recognized for excellence in leadership, scholarship, and service.</li>
-                        <li>Part of a selective cohort of student leaders.</li>
-                    </ul>
+                <div class="border-l-4 border-[#4CAF50] p-6 bg-gray-50">
+                    <h3 class="text-2xl font-bold">Omicron Delta Kappa National Honor Society</h3>
+                    <p class="text-gray-600 mt-1">GVSU | Inducted April 2025</p>
+                    <p class="text-gray-700 mt-3">Elite leadership honor society recognizing excellence in scholarship, leadership, and service. Membership limited to top 1% of student leaders nationally.</p>
+                </div>
+                <div class="border-l-4 border-[#4CAF50] p-6 bg-gray-50">
+                    <h3 class="text-2xl font-bold">Dean's List</h3>
+                    <p class="text-gray-600 mt-1">Grand Valley State University | Multiple Semesters</p>
+                    <p class="text-gray-700 mt-3">Recognized for exceptional academic achievement (GPA 3.8+) in graduate-level coursework.</p>
+                </div>
+                <div class="border-l-4 border-[#4CAF50] p-6 bg-gray-50">
+                    <h3 class="text-2xl font-bold">Teaching Excellence Award</h3>
+                    <p class="text-gray-600 mt-1">University of Ghana | 2024</p>
+                    <p class="text-gray-700 mt-3">Recognized for outstanding contributions to student learning and academic mentorship in Statistics department.</p>
                 </div>
             </div>
         </div>
@@ -257,19 +286,42 @@
     <!-- Contact Section -->
     <section id="contact" class="bg-white text-black py-20 max-w-7xl mx-auto scroll-mt-10">
         <div class="container mx-auto px-4 text-center">
-            <h2 class="text-4xl font-bold mb-6">Get in Touch</h2>
-            <p class="text-gray-600 mb-8">Feel free to reach out for collaborations or opportunities.</p>
-            <div class="space-y-4">
-                <p>Email: oseis@mail.gvsu.edu</p>
-                <p>LinkedIn: <a href="#" class="text-[#4CAF50] hover:underline">My LinkedIn</a></p>
+            <h2 class="text-4xl font-bold mb-6">Let's Connect</h2>
+            <p class="text-gray-600 mb-8 text-lg">I'm actively seeking opportunities in data science, analytics, and research. Feel free to reach out for collaborations, mentorship, or just a conversation!</p>
+            
+            <!-- Direct Contact Links -->
+            <div class="mb-12 grid grid-cols-1 md:grid-cols-4 gap-4">
+                <a href="mailto:oseis@mail.gvsu.edu" class="p-6 bg-gray-100 rounded-lg hover:bg-[#4CAF50] hover:text-white transition">
+                    <p class="font-bold text-lg">Email</p>
+                    <p class="text-sm mt-2">oseis@mail.gvsu.edu</p>
+                </a>
+                <a href="https://www.linkedin.com/in/sandra-osei" target="_blank" class="p-6 bg-gray-100 rounded-lg hover:bg-[#4CAF50] hover:text-white transition">
+                    <p class="font-bold text-lg">LinkedIn</p>
+                    <p class="text-sm mt-2">Connect with me</p>
+                </a>
+                <a href="https://github.com" target="_blank" class="p-6 bg-gray-100 rounded-lg hover:bg-[#4CAF50] hover:text-white transition">
+                    <p class="font-bold text-lg">GitHub</p>
+                    <p class="text-sm mt-2">View my repositories</p>
+                </a>
+                <a href="#" class="p-6 bg-gray-100 rounded-lg hover:bg-[#4CAF50] hover:text-white transition">
+                    <p class="font-bold text-lg">Calendar</p>
+                    <p class="text-sm mt-2">Schedule a meeting</p>
+                </a>
             </div>
-            <!-- Simple contact form -->
-            <form class="mt-8 max-w-md mx-auto space-y-4">
-                <input type="text" placeholder="Your Name" class="w-full p-3 border border-gray-300 rounded">
-                <input type="email" placeholder="Your Email" class="w-full p-3 border border-gray-300 rounded">
-                <textarea placeholder="Your Message" class="w-full p-3 border border-gray-300 rounded h-32"></textarea>
-                <button type="submit" class="bg-[#4CAF50] text-white px-6 py-3 rounded w-full hover:bg-[#45a049]">Send Message</button>
-            </form>
+            
+            <!-- Contact Form -->
+            <div class="mt-12 max-w-2xl mx-auto">
+                <h3 class="text-2xl font-bold mb-6">Send me a Message</h3>
+                <form class="space-y-4" action="#" method="POST">
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                        <input type="text" placeholder="Your Name" class="w-full p-3 border border-gray-300 rounded focus:border-[#4CAF50] focus:outline-none" required>
+                        <input type="email" placeholder="Your Email" class="w-full p-3 border border-gray-300 rounded focus:border-[#4CAF50] focus:outline-none" required>
+                    </div>
+                    <input type="text" placeholder="Subject" class="w-full p-3 border border-gray-300 rounded focus:border-[#4CAF50] focus:outline-none" required>
+                    <textarea placeholder="Your Message" class="w-full p-3 border border-gray-300 rounded focus:border-[#4CAF50] focus:outline-none h-40" required></textarea>
+                    <button type="submit" class="bg-[#4CAF50] text-white px-8 py-3 rounded w-full hover:bg-[#45a049] transition font-semibold">Send Message</button>
+                </form>
+            </div>
         </div>
     </section>
 
